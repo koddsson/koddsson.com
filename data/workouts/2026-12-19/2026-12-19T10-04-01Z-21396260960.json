@@ -1,0 +1,430 @@
+{
+  "activity": {
+    "achievement_count": 0,
+    "athlete": {
+      "id": 370718,
+      "id_str": "370718",
+      "resource_state": 1
+    },
+    "athlete_count": 1,
+    "available_zones": [
+      "heartrate",
+      "pace",
+      "power"
+    ],
+    "average_cadence": 69.8,
+    "average_heartrate": 143.6,
+    "average_speed": 1.961,
+    "average_watts": 236.4,
+    "best_efforts": [
+      {
+        "achievements": [],
+        "activity": {
+          "id": 21396260960,
+          "id_str": "21396260960",
+          "resource_state": 1,
+          "visibility": "everyone"
+        },
+        "athlete": {
+          "id": 370718,
+          "id_str": "370718",
+          "resource_state": 1
+        },
+        "distance": 400,
+        "elapsed_time": 174,
+        "end_index": 266,
+        "id": 89330814141,
+        "moving_time": 174,
+        "name": "400m",
+        "pr_rank": null,
+        "resource_state": 2,
+        "start_date": "2026-12-19T09:39:16Z",
+        "start_date_local": "2026-12-19T09:39:16Z",
+        "start_index": 92
+      },
+      {
+        "achievements": [],
+        "activity": {
+          "id": 21396260960,
+          "id_str": "21396260960",
+          "resource_state": 1,
+          "visibility": "everyone"
+        },
+        "athlete": {
+          "id": 370718,
+          "id_str": "370718",
+          "resource_state": 1
+        },
+        "distance": 805,
+        "elapsed_time": 382,
+        "end_index": 411,
+        "id": 89330814142,
+        "moving_time": 382,
+        "name": "1/2 mile",
+        "pr_rank": null,
+        "resource_state": 2,
+        "start_date": "2026-12-19T09:39:16Z",
+        "start_date_local": "2026-12-19T09:39:16Z",
+        "start_index": 29
+      },
+      {
+        "achievements": [],
+        "activity": {
+          "id": 21396260960,
+          "id_str": "21396260960",
+          "resource_state": 1,
+          "visibility": "everyone"
+        },
+        "athlete": {
+          "id": 370718,
+          "id_str": "370718",
+          "resource_state": 1
+        },
+        "distance": 1000,
+        "elapsed_time": 496,
+        "end_index": 544,
+        "id": 89330814143,
+        "moving_time": 496,
+        "name": "1K",
+        "pr_rank": null,
+        "resource_state": 2,
+        "start_date": "2026-12-19T09:39:16Z",
+        "start_date_local": "2026-12-19T09:39:16Z",
+        "start_index": 48
+      },
+      {
+        "achievements": [],
+        "activity": {
+          "id": 21396260960,
+          "id_str": "21396260960",
+          "resource_state": 1,
+          "visibility": "everyone"
+        },
+        "athlete": {
+          "id": 370718,
+          "id_str": "370718",
+          "resource_state": 1
+        },
+        "distance": 1609,
+        "elapsed_time": 811,
+        "end_index": 856,
+        "id": 89330814140,
+        "moving_time": 811,
+        "name": "1 mile",
+        "pr_rank": null,
+        "resource_state": 2,
+        "start_date": "2026-12-19T09:39:16Z",
+        "start_date_local": "2026-12-19T09:39:16Z",
+        "start_index": 45
+      }
+    ],
+    "calories": 205,
+    "comment_count": 0,
+    "commute": false,
+    "description": null,
+    "device_name": "Garmin Forerunner 970",
+    "device_watts": true,
+    "display_hide_heartrate_option": true,
+    "distance": 2331.8,
+    "elapsed_time": 1252,
+    "elev_high": 20.8,
+    "elev_low": 16.8,
+    "embed_token": "3cc9d5922d70ccc0380c479a6d35e4be4904fcdc",
+    "end_latlng": [
+      63.93,
+      -21.01
+    ],
+    "external_id": "garmin_ping_674571353444",
+    "flagged": false,
+    "from_accepted_tag": false,
+    "gear": {
+      "converted_distance": 680.4,
+      "distance": 680382,
+      "id": "g28655202",
+      "name": "Kiprun KD-900",
+      "nickname": null,
+      "primary": false,
+      "resource_state": 2,
+      "retired": false
+    },
+    "gear_id": "g28655202",
+    "has_heartrate": true,
+    "has_kudoed": false,
+    "heartrate_opt_out": false,
+    "hide_from_home": false,
+    "id": 21396260960,
+    "id_str": "21396260960",
+    "kilojoules": 279.9,
+    "kudos_count": 0,
+    "laps": [
+      {
+        "activity": {
+          "id": 21396260960,
+          "id_str": "21396260960",
+          "resource_state": 1,
+          "visibility": "everyone"
+        },
+        "athlete": {
+          "id": 370718,
+          "id_str": "370718",
+          "resource_state": 1
+        },
+        "average_cadence": 70.8,
+        "average_heartrate": 133.6,
+        "average_speed": 1.99,
+        "average_watts": 245.5,
+        "device_watts": true,
+        "distance": 1000,
+        "elapsed_time": 567,
+        "end_index": 504,
+        "id": 76314057251,
+        "lap_index": 0,
+        "max_heartrate": 180,
+        "max_speed": 2.6,
+        "moving_time": 503,
+        "name": "Lap 0",
+        "pace_zone": 1,
+        "resource_state": 2,
+        "split": 0,
+        "start_date": "2026-12-19T09:39:16Z",
+        "start_date_local": "2026-12-19T09:39:16Z",
+        "start_index": 0,
+        "total_elevation_gain": 5.8
+      },
+      {
+        "activity": {
+          "id": 21396260960,
+          "id_str": "21396260960",
+          "resource_state": 1,
+          "visibility": "everyone"
+        },
+        "athlete": {
+          "id": 370718,
+          "id_str": "370718",
+          "resource_state": 1
+        },
+        "average_cadence": 69.5,
+        "average_heartrate": 150.5,
+        "average_speed": 1.93,
+        "average_watts": 231.3,
+        "device_watts": true,
+        "distance": 1000,
+        "elapsed_time": 517,
+        "end_index": 1022,
+        "id": 76314057252,
+        "lap_index": 1,
+        "max_heartrate": 168,
+        "max_speed": 2.6,
+        "moving_time": 517,
+        "name": "Lap 1",
+        "pace_zone": 1,
+        "resource_state": 2,
+        "split": 1,
+        "start_date": "2026-12-19T09:48:44Z",
+        "start_date_local": "2026-12-19T09:48:44Z",
+        "start_index": 505,
+        "total_elevation_gain": 5
+      },
+      {
+        "activity": {
+          "id": 21396260960,
+          "id_str": "21396260960",
+          "resource_state": 1,
+          "visibility": "everyone"
+        },
+        "athlete": {
+          "id": 370718,
+          "id_str": "370718",
+          "resource_state": 1
+        },
+        "average_cadence": 67.8,
+        "average_heartrate": 152.4,
+        "average_speed": 1.98,
+        "average_watts": 225.7,
+        "device_watts": true,
+        "distance": 331.84,
+        "elapsed_time": 168,
+        "end_index": 1189,
+        "id": 76314057253,
+        "lap_index": 2,
+        "max_heartrate": 169,
+        "max_speed": 2.68,
+        "moving_time": 168,
+        "name": "Lap 2",
+        "pace_zone": 1,
+        "resource_state": 2,
+        "split": 2,
+        "start_date": "2026-12-19T09:57:22Z",
+        "start_date_local": "2026-12-19T09:57:22Z",
+        "start_index": 1023,
+        "total_elevation_gain": 0
+      }
+    ],
+    "location_city": null,
+    "location_country": null,
+    "location_state": null,
+    "manual": false,
+    "map": {
+      "id": "a21396260960",
+      "polyline": "ypdeKllf_C@Q?J@GMEJFCEKGIBm@`AGDK@OTCdA?bBG`B@dAB\\\\bCPvBLrBJv@\\jA@HU~BGVILQ@SIC@O^APFb@?n@I\\i@|A_@hBIT_@p@iB|Fe@rAQt@Wl@eAvD{@nC[zASPK?KDKZGX@zADRL\\@DG^?TPl@?Hm@`CwAhCg@nA_@vAm@vCSj@c@`AKZADEC@BTk@^w@Ri@r@mDf@cB^{@lAuB^aBN_@?QKm@?q@Oo@@e@CaAJk@JOP?NMj@cCl@kBZgAlAwDRw@vAmE^wATm@PUJUl@iCb@mABa@GaAJc@DGXBNCHMDSRmB?UQo@E_@I_@]aFg@aEC{@DgDA}ABULUHCD@Zi@PMZE",
+      "resource_state": 3,
+      "summary_polyline": "ypdeKllf_C@Q?J@GMEJFCEKGIBm@`AGDK@OTCdA?bBG`B@dAB\\\\bCPvBLrBJv@\\jA@HU~BGVILQ@SIC@O^APFb@?n@I\\i@|A_@hBIT_@p@iB|Fe@rAQt@Wl@eAvD{@nC[zASPK?KDKZGX@zADRL\\@DG^?TPl@?Hm@`CwAhCg@nA_@vAm@vCSj@c@`AKZADEC@BTk@^w@Ri@r@mDf@cB^{@lAuB^aBN_@?QKm@?q@Oo@@e@CaAJk@JOP?NMj@cCl@kBZgAlAwDRw@vAmE^wATm@PUJUl@iCb@mABa@GaAJc@DGXBNCHMDSRmB?UQo@E_@I_@]aFg@aEC{@DgDA}ABULUHCD@Zi@PMZE"
+    },
+    "max_heartrate": 180,
+    "max_speed": 2.68,
+    "max_watts": 351,
+    "moving_time": 1189,
+    "name": "Morning Run",
+    "perceived_exertion": 1,
+    "photo_count": 0,
+    "photos": {
+      "count": 0,
+      "primary": null
+    },
+    "pr_count": 0,
+    "prefer_perceived_exertion": null,
+    "private": false,
+    "resource_state": 3,
+    "segment_efforts": [],
+    "similar_activities": {
+      "average_speed": 1.96114381833474,
+      "effort_count": 1,
+      "frequency_milestone": null,
+      "max_average_speed": 1.96114381833474,
+      "mid_average_speed": 1.96114381833474,
+      "min_average_speed": 1.96114381833474,
+      "pr_rank": null,
+      "resource_state": 2,
+      "trend": {
+        "current_activity_index": 0,
+        "direction": 0,
+        "max_speed": 1.96114381833474,
+        "mid_speed": 1.96114381833474,
+        "min_speed": 1.96114381833474,
+        "speeds": [
+          1.96114381833474
+        ]
+      }
+    },
+    "splits_metric": [
+      {
+        "average_grade_adjusted_speed": 2.04,
+        "average_heartrate": 133.619718309859,
+        "average_speed": 1.99,
+        "distance": 1000.7,
+        "elapsed_time": 566,
+        "elevation_difference": -0.8,
+        "moving_time": 502,
+        "pace_zone": 1,
+        "split": 1
+      },
+      {
+        "average_grade_adjusted_speed": 1.95,
+        "average_heartrate": 150.411306042885,
+        "average_speed": 1.93,
+        "distance": 1000.7,
+        "elapsed_time": 518,
+        "elevation_difference": -1.4,
+        "moving_time": 518,
+        "pace_zone": 1,
+        "split": 2
+      },
+      {
+        "average_grade_adjusted_speed": 1.98,
+        "average_heartrate": 152.333333333333,
+        "average_speed": 1.97,
+        "distance": 330.4,
+        "elapsed_time": 168,
+        "elevation_difference": 0.4,
+        "moving_time": 168,
+        "pace_zone": 1,
+        "split": 3
+      }
+    ],
+    "splits_standard": [
+      {
+        "average_grade_adjusted_speed": 2,
+        "average_heartrate": 139.641625615764,
+        "average_speed": 1.96,
+        "distance": 1610,
+        "elapsed_time": 886,
+        "elevation_difference": -0.2,
+        "moving_time": 822,
+        "pace_zone": 1,
+        "split": 1
+      },
+      {
+        "average_grade_adjusted_speed": 1.97,
+        "average_heartrate": 152.385245901639,
+        "average_speed": 1.97,
+        "distance": 721.8,
+        "elapsed_time": 366,
+        "elevation_difference": -1.6,
+        "moving_time": 366,
+        "pace_zone": 1,
+        "split": 2
+      }
+    ],
+    "sport_image_visibility": "everyone",
+    "sport_type": "Run",
+    "start_date": "2026-12-19T09:39:16Z",
+    "start_date_local": "2026-12-19T09:39:16Z",
+    "start_latlng": [
+      63.93,
+      -21.01
+    ],
+    "stats_visibility": [
+      {
+        "type": "heart_rate",
+        "visibility": "everyone"
+      },
+      {
+        "type": "pace",
+        "visibility": "everyone"
+      },
+      {
+        "type": "power",
+        "visibility": "everyone"
+      },
+      {
+        "type": "speed",
+        "visibility": "everyone"
+      },
+      {
+        "type": "calories",
+        "visibility": "everyone"
+      },
+      {
+        "type": "weight_lifted",
+        "visibility": "everyone"
+      }
+    ],
+    "suffer_score": 19,
+    "tags": [],
+    "timezone": "(GMT+00:00) Atlantic/Reykjavik",
+    "total_elevation_gain": 5,
+    "total_photo_count": 0,
+    "trainer": false,
+    "type": "Run",
+    "upload_id": 22570402497,
+    "upload_id_str": "22570402497",
+    "utc_offset": 0,
+    "visibility": "everyone",
+    "weighted_average_watts": 244,
+    "workout_type": null
+  },
+  "payload": {
+    "aspect_type": "create",
+    "event_time": 1797674640,
+    "object_id": 21396260960,
+    "object_id_str": "21396260960",
+    "object_type": "activity",
+    "owner_id": 370718,
+    "owner_id_str": "370718",
+    "subscription_id": 314269,
+    "updates": {},
+    "upload_id_str": "22570402497"
+  },
+  "received_at": "2026-12-19T10:04:01.406Z",
+  "source": "strava"
+}
