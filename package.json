@@ -22,7 +22,7 @@
     "@lhci/cli": "^0.16.1",
     "cssnano": "^10.0.1",
     "markdown-it": "^15.0.3",
-    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-footnote": "^4.1.0",
     "puppeteer": "26.0.0"
   },
   "dependencies": {
