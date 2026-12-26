@@ -146,7 +146,7 @@
     "calories": 322,
     "comment_count": 0,
     "commute": false,
-    "description": null,
+    "description": "",
     "device_name": "Garmin Forerunner 970",
     "device_watts": true,
     "display_hide_heartrate_option": true,
@@ -333,12 +333,21 @@
     "max_speed": 3.08,
     "max_watts": 519,
     "moving_time": 1763,
-    "name": "Afternoon Run",
+    "name": "Dýrafjörður Run",
     "perceived_exertion": null,
     "photo_count": 0,
     "photos": {
-      "count": 0,
-      "primary": null
+      "count": 3,
+      "primary": {
+        "media_type": 1,
+        "source": 1,
+        "unique_id": "CE46DB29-9BDD-49EE-B576-B48491AA788B",
+        "urls": {
+          "100": "https://dgtzuqphqg23d.cloudfront.net/FEzItAcFwrZidVXzBwhAJR8BfHpiYIWYLBRmSPFCh24-96x128.jpg",
+          "600": "https://dgtzuqphqg23d.cloudfront.net/FEzItAcFwrZidVXzBwhAJR8BfHpiYIWYLBRmSPFCh24-576x768.jpg"
+        }
+      },
+      "use_primary_photo": true
     },
     "pr_count": 0,
     "prefer_perceived_exertion": null,
@@ -485,7 +494,7 @@
     "tags": [],
     "timezone": "(GMT+00:00) Atlantic/Reykjavik",
     "total_elevation_gain": 60,
-    "total_photo_count": 0,
+    "total_photo_count": 3,
     "trainer": false,
     "type": "Run",
     "upload_id": 22649918133,
@@ -493,20 +502,21 @@
     "utc_offset": 0,
     "visibility": "everyone",
     "weighted_average_watts": 244,
-    "workout_type": null
+    "workout_type": 0
   },
   "payload": {
-    "aspect_type": "create",
-    "event_time": 1798296479,
+    "aspect_type": "update",
+    "event_time": 1798297169,
     "object_id": 21474485894,
     "object_id_str": "21474485894",
     "object_type": "activity",
     "owner_id": 370718,
     "owner_id_str": "370718",
     "subscription_id": 314269,
-    "updates": {},
-    "upload_id_str": "22649918133"
+    "updates": {
+      "title": "Dýrafjörður Run"
+    }
   },
-  "received_at": "2026-12-26T14:48:00.726Z",
+  "received_at": "2026-12-26T14:59:30.088Z",
   "source": "strava"
 }
